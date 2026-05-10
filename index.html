@@ -1,407 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome link head mein add karo agar nahi hai -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <title>Akasha Iqbal — Portfolio</title>
 </head>
-
 <body>
-    <header>
-        <nav>
-<button class="hamburger" onclick="toggleMenu()">&#9776;</button>
-            <i class="fas fa-user-circle profile-icon"></i>
-            <div class="nav-links" id="navLinks">
-                <a href="#home">Home</a>
-                <a href="#skills">Skills</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="btn" id="navBtn">
-    <button onclick="window.location.href='#contact'">Hire Me</button>
-   <a href="Akasha_Iqbal_CV.pdf" download="Akasha_Iqbal_CV.pdf">
-    <button>Download CV</button>
-</a>
-</div>
-        </nav>
-    </header>
-    <main>
-        <section class="hero fade-up" id="home">
-            <div class="hero-content">
-                <h3 style="  border-radius: 30px; ">
-                    Hello I'm
-                </h3>
-                <h1>
-                    Akasha Iqbal
-                </h1>
-                <h4>
-                    Web Developer
-                </h4>
-                <p>I build fast, modern, and responsive websites that don't just look great — they perform. With a
-                    strong foundation in front-end development and an eye for design, I create digital experiences that
-                    leave a lasting impression</p>
 
-               
-            </div>
-            <div class="hero-image">
-                <img src="images/m3.c6f768de95b90e5cd496.jpg" alt="">
-            </div>
-
-        </section>
-
-        <!-- About -->
-        <!-- About -->
-        <section class="about  fade-up" id="about">
-            <div class="about-image">
-                <img src="images/image.png" alt="Akasha Iqbal">
-            </div>
-            <div class="about-content">
-                <h2>About Me</h2>
-                <h4>BS Software Engineering</h4>
-                <p>I am Akasha Iqbal, a BS Software Engineering graduate from University of Sargodha, based in Sargodha,
-                    Pakistan. Last year, I completed a remote internship at TIERS Limited as a MERN Stack Developer,
-                    where I gained hands-on experience in building full stack web applications. My skill set includes
-                    HTML, CSS, JavaScript, React, Node.js, MongoDB, and GitHub. I am passionate about writing clean,
-                    efficient code and creating seamless user experiences. Outside of coding, I enjoy book reading and
-                    gardening, which keep me creative and grounded. My goal is to become a confident and skilled Full
-                    Stack Developer who builds impactful digital products.</p>
-                <div class="about-info">
-                    <p><strong>Location:</strong> Sargodha, Pakistan</p>
-                    <p><strong>Education:</strong> University of Sargodha — BS Software Engineering</p>
-                    <p><strong>Internship:</strong> TIERS Limited — MERN Stack Developer</p>
-                    <p><strong>Hobbies:</strong> Book Reading, Gardening</p>
-                </div>
-            </div>
-        </section>
-        <!-- skills -->
-       <section class="skills  fade-up" id="skills">
-  <h1>Skills</h1>
-
-  <p class="skills-label">⬡ Frontend</p>
-  <div class="frontend">
-    <div class="skills-box">
-      <img src="images/html5-original.svg" alt="HTML">
-      <h3>HTML</h3>
-      <p>Semantic markup and structuring modern web pages cleanly.</p>
-    </div>
-    <div class="skills-box">
-      <img src="images/css3-original.svg" alt="CSS">
-      <h3>CSS</h3>
-      <p>Responsive layouts, animations, and polished UI styling.</p>
-    </div>
-    <div class="skills-box">
-      <img src="images/javascript-original.svg" alt="JavaScript">
-      <h3>JavaScript</h3>
-      <p>DOM manipulation, ES6+, and building interactive interfaces.</p>
-    </div>
-  </div>
-
-  <hr class="skills-divider">
-
-  <p class="skills-label">⬡ Backend</p>
-  <div class="backend">
-    <div class="skills-box">
-      <img src="images/react-original.svg" alt="React">
-      <h3>React</h3>
-      <p>Component-based UI, hooks, and SPA architecture.</p>
-    </div>
-    <div class="skills-box">
-      <img src="images/nodejs-original.svg" alt="Node.js">
-      <h3>Node.js</h3>
-      <p>REST APIs, Express.js, middleware, and backend logic.</p>
-    </div>
-    <div class="skills-box">
-      <img src="images/mongodb-original.svg" alt="MongoDB">
-      <h3>MongoDB</h3>
-      <p>NoSQL design, CRUD operations, and Mongoose modeling.</p>
-    </div>
-  </div>
-</section>
-<!-- Projects Section -->
-<section class="projects  fade-up" id="projects">
-  <div class="projects-top">
-    <p class="projects-label">What I've built</p>
-    <h1>Projects</h1>
-  </div>
-
-  <div class="projects-grid">
-
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #f3e8ff, #c084e8);">📔</div>
-      <div class="proj-body">
-        <span class="proj-tag">React · Node.js</span>
-        <h3>Mindful Journal</h3>
-        <p>A wellness web app for daily journaling, mood tracking, and mindfulness exercises.</p>
-        <div class="proj-btns">
-         <a href="https://mindfuljournal.it.com"> <button class="btn-demo">Live Demo</button></a>
-         
-  
-</a>
-        </div>
+  <!-- ───── NAV ───── -->
+  <header>
+    <nav>
+      <div class="nav-logo">Akasha<span>.</span></div>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Education</a>
+        <a href="#contact">Contact</a>
       </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #e8f4ff, #84bff5);">🏨</div>
-      <div class="proj-body">
-        <span class="proj-tag">React Node.js</span>
-        <h3>Grand Horizon</h3>
-        <p>A hotel reservation website with room browsing, booking form, and availability check.</p>
-        <div class="proj-btns"><a href="https://mindfuljournal.it.com"> <button class="btn-demo">Live Demo</button></a>
-        
-       
-        </div>
+      <div class="btn" id="navBtn">
+        <button onclick="window.location.href='#contact'">Hire Me</button>
+        <a href="Akasha_Iqbal_CV.pdf" download="Akasha_Iqbal_CV.pdf">
+          <button class="btn-outline">Download CV</button>
+        </a>
       </div>
-    </div>
+    </nav>
+  </header>
 
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #fff0f5, #f9a8c9);">🎂</div>
-      <div class="proj-body">
-        <span class="proj-tag">HTML · CSS . Js</span>
-        <h3>Leceria Cakes</h3>
-        <p>A sweet bakery website showcasing cakes, custom orders, and an online menu.</p>
-        <div class="proj-btns">
-          <a href="https://leceria-cakes.vercel.app/"> <button class="btn-demo">Live Demo</button></a>
-         
-         
+  <main>
+
+    <!-- ───── HERO ───── -->
+    <section class="hero fade-up" id="home">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Akasha Iqbal</h1>
+        <h2 class="hero-title">
+          <span class="typed-text" id="typed"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc">I build fast, modern, and responsive websites that don't just look great — they perform. With a strong foundation in front-end development and an eye for design, I create digital experiences that leave a lasting impression.</p>
+        <div class="hero-btns">
+          <button onclick="window.location.href='#contact'">Hire Me</button>
+          <a href="Akasha_Iqbal_CV.pdf" download="Akasha_Iqbal_CV.pdf">
+            <button class="btn-outline">Download CV</button>
+          </a>
         </div>
-      </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #f3e8ff, #a78bfa);">💼</div>
-      <div class="proj-body">
-        <span class="proj-tag">HTML· CSS .JS</span>
-        <h3>Portfolio</h3>
-        <p>A personal portfolio to showcase skills, projects, and contact information.</p>
-        <div class="proj-btns">
-          <button class="btn-demo">Live Demo</button>
-         
-        </div>
-      </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #e8fff4, #6ee7b7);">🎵</div>
-      <div class="proj-body">
-        <span class="proj-tag">React</span>
-        <h3>Music Website</h3>
-        <p>A music streaming UI with player controls and artist pages.</p>
-        <div class="proj-btns">
-          <button class="btn-demo">Live Demo</button>
-         
-        </div>
-      </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-img-placeholder" style="background: linear-gradient(135deg, #fefce8, #fde68a);">🎓</div>
-      <div class="proj-body">
-        <span class="proj-tag">HTML · CSS</span>
-        <h3>University Template</h3>
-        <p>A clean university website template with departments and admission info.</p>
-        <div class="proj-btns">
-          <button class="btn-demo">Live Demo</button>
-          
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Education and Experience -->
- <!-- Experience / Education Section -->
-<section class="timeline-section  fade-up" id="experience">
-    <h2 class="section-title">Experience & Education</h2>
-
-    <div class="timeline">
-
-        <!-- Education -->
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-                <span class="timeline-year">2022 — 2026</span>
-                <h3>BS Software Engineering</h3>
-                <h4>UOS, Sargodha</h4>
-                <p>Completed Bachelor's degree in Software Engineering with focus on web development, databases, and software design principles.</p>
-            </div>
-        </div>
-        
-
-        <!-- Internship -->
-        <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-                <span class="timeline-year">2024</span>
-                <h3>MERN Stack Developer — Intern</h3>
-                <h4>TIERS Limited (Remote)</h4>
-                <p>Worked on full stack web applications using MongoDB, Express, React, and Node.js. Gained real-world experience in building and deploying web apps.</p>
-            </div>
-        </div>
-
-    </div>
-</section>
- 
- <!-- Contact -->
-  <section class="contact-section  fade-up" id="contact">
-  <div class="contact-box">
-
-    <!-- Left Side Info -->
-    <div class="contact-info">
-      <h2>Get In Touch</h2>
-
-      <div class="info-item">
-        <span class="icon-box"><i class="fas fa-map-marker-alt"></i></span>
-        <div>
-          <h4>Location</h4>
-          <p>Sargodha, Pakistan</p>
-        </div>
-      </div>
-
-      <div class="info-item">
-        <span class="icon-box"><i class="fas fa-envelope"></i></span>
-        <div>
-          <h4>Email</h4>
-          <p>akashaiqbal@gmail.com</p>
-        </div>
-      </div>
-
-      <div class="social">
-        <span class="connect-title">Connect with me</span>
-        <div class="social-icons">
-          <a href="#"><i class="fab fa-github"></i></a>
-          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <div class="hero-socials">
+          <a href="https://github.com/Akasha113"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/akasha-iqbal"><i class="fab fa-linkedin-in"></i></a>
           <a href="#"><i class="fab fa-instagram"></i></a>
         </div>
       </div>
-    </div>
+      <div class="hero-image">
+        <div class="hero-img-ring">
+          <img src="images/m3.c6f768de95b90e5cd496.jpg" alt="Akasha Iqbal" />
+        </div>
+      </div>
+    </section>
 
-    <!-- Right Side Form -->
-    <div class="contact-form">
-      <h2>Send Message</h2>
-    <form id="contact-form">
-    <input type="text" name="name" placeholder="Full Name" required>
-    <input type="email" name="email" placeholder="Email" required>
-    <textarea name="message" placeholder="Type your message..." required></textarea>
-    <button type="submit">Send Message</button>
-</form>
+    <!-- ───── ABOUT ───── -->
+    <section class="about fade-up" id="about">
+      <div class="about-image">
+        <img src="images/image.png" alt="Akasha Iqbal" />
+      </div>
+      <div class="about-content">
+        <p class="section-label">Who I Am</p>
+        <h2>About <span class="accent">Me</span></h2>
+        <h4>BS Software Engineering</h4>
+        <p>I am Akasha Iqbal, a BS Software Engineering graduate from University of Sargodha, based in Sargodha, Pakistan. I completed a remote internship at TIERS Limited as a MERN Stack Developer, gaining hands-on experience in building full-stack web applications. I am passionate about writing clean, efficient code and creating seamless user experiences.</p>
+        <div class="about-info">
+          <div class="info-chip"><i class="fas fa-map-marker-alt"></i> Sargodha, Pakistan</div>
+          <div class="info-chip"><i class="fas fa-graduation-cap"></i> University of Sargodha — BSEE</div>
+          <div class="info-chip"><i class="fas fa-briefcase"></i> TIERS Limited — MERN Intern</div>
+          <div class="info-chip"><i class="fas fa-heart"></i> Book Reading, Gardening</div>
+        </div>
+      </div>
+    </section>
 
-<!-- Popup -->
-<div id="successPopup" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:white; padding:40px; border-radius:16px; box-shadow:0 10px 40px rgba(110,43,138,0.3); text-align:center; z-index:9999;">
-    <div style="font-size:50px;">✅</div>
-    <h3 style="color:#6E2B8A; margin:16px 0 8px;">Message Sent!</h3>
-    <p style="color:#555;">Thank you! I will get back to you soon.</p>
-    <button onclick="document.getElementById('successPopup').style.display='none'" style="margin-top:16px;">Close</button>
-</div>
+    <!-- ───── SKILLS ───── -->
+    <section class="skills fade-up" id="skills">
 
-<!-- Dark overlay -->
+      <!-- Big bold heading -->
+      <div class="skills-heading-wrap">
+        <p class="section-label center">What I Know</p>
+        <h1 class="skills-main-title">My <span class="accent">Skills</span></h1>
+      </div>
 
-    </div>
+      <!-- Software-style icon badges row -->
+      <div class="skills-badges-row">
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-html">Ht</span> HTML5
+        </div>
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-css">Cs</span> CSS3
+        </div>
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-js">JS</span> JavaScript
+        </div>
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-react">⚛</span> React
+        </div>
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-node">No</span> Node.js
+        </div>
+        <div class="skill-badge">
+          <span class="skill-badge-icon icon-mongo">Mg</span> MongoDB
+        </div>
+      </div>
 
-  </div>
-</section>
- 
-    </main>
-    <!-- <footer>
+      <!-- Three detail cards with bullet lists — like the reel -->
+      <div class="skills-cards-row">
 
-    </footer> -->
-    <footer class="footer">
+        <div class="skills-detail-card">
+          <div class="skills-detail-card-title">Frontend</div>
+          <ul class="skills-bullet-list">
+            <li>Semantic HTML5 markup &amp; accessibility</li>
+            <li>CSS3 layouts — Flexbox &amp; Grid</li>
+            <li>Animations, transitions &amp; polished UI</li>
+            <li>Responsive design for all screen sizes</li>
+            <li>JavaScript ES6+ &amp; DOM manipulation</li>
+          </ul>
+        </div>
+
+        <div class="skills-detail-card">
+          <div class="skills-detail-card-title">Frameworks &amp; Libraries</div>
+          <ul class="skills-bullet-list">
+            <li>React — hooks, components &amp; SPA architecture</li>
+            <li>Node.js with Express.js backend</li>
+            <li>REST API design &amp; middleware</li>
+            <li>MongoDB — NoSQL &amp; Mongoose modeling</li>
+            <li>Full-stack MERN application deployment</li>
+          </ul>
+        </div>
+
+        <div class="skills-detail-card">
+          <div class="skills-detail-card-title">Tools &amp; Soft Skills</div>
+          <ul class="skills-bullet-list">
+            <li>Git &amp; GitHub version control</li>
+            <li>Vercel &amp; cloud deployment</li>
+            <li>Clean, readable &amp; maintainable code</li>
+            <li>Attention to detail &amp; UI polish</li>
+            <li>Fast learner &amp; strong problem solver</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ───── PROJECTS ───── -->
+    <section class="projects fade-up" id="projects">
+
+      <div class="projects-heading-wrap">
+        <p class="section-label center">What I've Built</p>
+        <h1 class="projects-main-title">My <span class="accent">Projects</span></h1>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#1a0533,#6E2B8A);">
+            <span class="proj-year">2026</span>
+            <div class="proj-thumb-emoji">📔</div>
+            <div class="proj-thumb-name">Mindful Journal</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">React · Node.js</span>
+            <h3>Mindful Journal</h3>
+            <p>A wellness web app for daily journaling, mood tracking, and mindfulness exercises.</p>
+            <div class="proj-btns">
+              <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#001533,#0a3a6e);">
+            <span class="proj-year">2025</span>
+            <div class="proj-thumb-emoji">🏨</div>
+            <div class="proj-thumb-name">Grand Horizon</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">React · Node.js</span>
+            <h3>Grand Horizon</h3>
+            <p>A hotel reservation website with room browsing, booking form, and availability check.</p>
+            <div class="proj-btns">
+              <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#330015,#6e0a2f);">
+            <span class="proj-year">2024</span>
+            <div class="proj-thumb-emoji">🎂</div>
+            <div class="proj-thumb-name">Leceria Cakes</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">HTML · CSS · JS</span>
+            <h3>Leceria Cakes</h3>
+            <p>A sweet bakery website showcasing cakes, custom orders, and an online menu.</p>
+            <div class="proj-btns">
+              <a href="https://leceria-cakes.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#0d0d33,#1a1a6e);">
+            <span class="proj-year">2026</span>
+            <div class="proj-thumb-emoji">💼</div>
+            <div class="proj-thumb-name">Portfolio</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">HTML · CSS · JS</span>
+            <h3>Portfolio</h3>
+            <p>A personal portfolio to showcase skills, projects, and contact information.</p>
+            <div class="proj-btns">
+              <a href="https://portfolio-cqyi.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#003322,#006644);">
+            <span class="proj-year">2026</span>
+            <div class="proj-thumb-emoji">🎵</div>
+            <div class="proj-thumb-name">Music Website</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">React</span>
+            <h3>Music Website</h3>
+            <p>A music streaming UI with player controls and artist pages.</p>
+            <div class="proj-btns">
+              <button class="btn-demo-ghost">Coming Soon</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-thumb" style="background: linear-gradient(135deg,#1a1500,#4a3c00);">
+            <span class="proj-year">2025</span>
+            <div class="proj-thumb-emoji">🎓</div>
+            <div class="proj-thumb-name">Uni Template</div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-tag">HTML · CSS</span>
+            <h3>University Template</h3>
+            <p>A clean university website template with departments and admission info.</p>
+            <div class="proj-btns">
+              <button class="btn-demo-ghost">Coming Soon</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ───── EXPERIENCE & EDUCATION ───── -->
+    <section class="timeline-section fade-up" id="experience">
+      <p class="section-label center">My Story</p>
+      <h2 class="section-title">My <span class="accent">Journey</span></h2>
+
+      <div class="journey-grid">
+
+        <div class="journey-col">
+          <h3 class="journey-col-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-year">2022 — 2026</span>
+                <h3>BS Software Engineering</h3>
+                <h4>University of Sargodha</h4>
+                <p>Completed Bachelor's in Software Engineering with focus on web development, databases, and software design principles.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-year">2020 — 2022</span>
+                <h3>FSc Pre-Engineering</h3>
+                <h4>College, Sargodha</h4>
+                <p>Completed FSc with strong foundation in Mathematics, Physics, and analytical problem-solving skills.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="journey-col">
+          <h3 class="journey-col-title"><i class="fas fa-briefcase"></i> Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-year">2024</span>
+                <h3>MERN Stack Developer — Intern</h3>
+                <h4>TIERS Limited (Remote)</h4>
+                <p>Worked on full-stack web applications using MongoDB, Express, React, and Node.js. Gained real-world experience building and deploying production web apps.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <span class="timeline-year">2023 — Present</span>
+                <h3>Personal Projects</h3>
+                <h4>Freelance / Self-Directed</h4>
+                <p>Built full-stack projects including Mindful Journal, Grand Horizon hotel booking, and Leceria Cakes bakery website.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ───── CONTACT ───── -->
+    <section class="contact-section fade-up" id="contact">
+      <p class="section-label center">Let's Talk</p>
+      <h2 class="section-title">Contact <span class="accent">Me!</span></h2>
+
+      <div class="contact-box">
+
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p class="contact-sub">Have a project in mind or want to hire me? Drop a message and I'll get back to you shortly.</p>
+
+          <div class="info-item">
+            <span class="icon-box"><i class="fas fa-map-marker-alt"></i></span>
+            <div>
+              <h4>Location</h4>
+              <p>Sargodha, Pakistan</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="icon-box"><i class="fas fa-envelope"></i></span>
+            <div>
+              <h4>Email</h4>
+              <p>akashaiqbal@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="social">
+            <span class="connect-title">Connect with me</span>
+            <div class="social-icons">
+              <a href="https://github.com/Akasha113"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/akasha-iqbal"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send Message</h3>
+          <form id="contact-form">
+            <div class="form-grid">
+              <input type="text" name="name" placeholder="Full Name" required>
+              <input type="email" name="email" placeholder="Email Address" required>
+              <input type="tel" name="phone" placeholder="Mobile Number">
+              <input type="text" name="subject" placeholder="Email Subject">
+            </div>
+            <textarea name="message" placeholder="Your Message..." required></textarea>
+            <button type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="footer">
     <div class="footer-content">
-        <h3 class="footer-logo">Akasha Iqbal</h3>
-        <p class="footer-tagline">Full Stack Developer | MERN Stack</p>
-
-        <div class="footer-social">
-            <a href="#"><i class="fab fa-github"></i></a>
-            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-        </div>
-
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="footer-divider"></div>
-
-        <p class="footer-copy">
-            &copy; 2025 Akasha Iqbal. All Rights Reserved.
-        </p>
+      <h3 class="footer-logo">Akasha<span>.</span></h3>
+      <p class="footer-tagline">Full Stack Developer | MERN Stack</p>
+      <div class="footer-social">
+        <a href="https://github.com/Akasha113"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/akasha-iqbal"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">&copy; 2025 Akasha Iqbal. All Rights Reserved.</p>
     </div>
-</footer>
+  </footer>
 
-<script src="script.js"></script>
+  <!-- Success Popup -->
+  <div id="successPopup" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:#0d1b3e; border:1px solid #00b4d8; padding:40px; border-radius:16px; box-shadow:0 10px 40px rgba(0,180,216,0.3); text-align:center; z-index:9999;">
+    <div style="font-size:50px;">✅</div>
+    <h3 style="color:#00b4d8; margin:16px 0 8px;">Message Sent!</h3>
+    <p style="color:#aaa;">Thank you! I will get back to you soon.</p>
+    <button onclick="document.getElementById('successPopup').style.display='none'" style="margin-top:16px; background:#00b4d8; border:none; padding:10px 24px; border-radius:8px; color:#000; font-weight:700; cursor:pointer;">Close</button>
+  </div>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Portfolio mein yeh sections hone chahiye, step by step:
-
----
-
-**Step 1 — Hero Section** ✅ (already done)
-- Naam, title, paragraph
-- Hire Me + Download CV buttons
-
-**Step 2 — About Section**
-- Thodi detail apne baare mein
-- Education, experience
-- Ek photo
-
-**Step 3 — Skills Section**
-- HTML, CSS, JavaScript, React etc.
-- Progress bars ya skill cards
-
-**Step 4 — Projects Section**
-- Apne banaye hue projects dikhaao
-- Project image, naam, description
-- Live Demo + GitHub buttons
-
-**Step 5 — Experience / Education Section**
-- Timeline style mein
-- Kahan parha, kya kiya
-
-**Step 6 — Contact Section**
-- Name, Email, Message form
-- Social media links (GitHub, LinkedIn)
-
-**Step 7 — Footer**
-- Copyright
-- Social icons
-
----
-
-**Most important sections:**
-Projects aur Skills — ye HR aur clients sabse pehle dekhte hain.
-
-Konsa step pehle banana hai? Main code likh deta hoon. 😊 -->
