@@ -36,7 +36,24 @@ document.addEventListener("DOMContentLoaded", typeEffect);
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
+      // stagger projects and badges for a polished entrance
+      let delay = 0;
+      const projectsGrid = entry.target.closest('.projects-grid');
+      if (projectsGrid) {
+        const cards = Array.from(projectsGrid.querySelectorAll('.proj-card'));
+        const idx = cards.indexOf(entry.target);
+        if (idx >= 0) delay = idx * 120;
+      }
+      if (entry.target.classList.contains('skill-badge')) {
+        const badges = Array.from(document.querySelectorAll('.skill-badge'));
+        const idx = badges.indexOf(entry.target);
+        if (idx >= 0) delay = idx * 80;
+      }
+      entry.target.style.transitionDelay = delay + 'ms';
       entry.target.classList.add('visible');
+    } else {
+      // reset delay when element leaves viewport
+      entry.target.style.transitionDelay = '';
     }
   });
 }, { threshold: 0.12 });
@@ -56,9 +73,9 @@ window.addEventListener('scroll', () => {
     }
   });
   navLinks.forEach(link => {
-    link.style.color = '';
+    link.classList.remove('active');
     if (link.getAttribute('href') === '#' + current) {
-      link.style.color = '#00b4d8';
+      link.classList.add('active');
     }
   });
 });
@@ -78,6 +95,14 @@ function toggleMenu() {
   document.getElementById('navLinks').classList.toggle('open');
   document.getElementById('navBtn').classList.toggle('open');
 }
+
+// close mobile menu when a nav link is clicked (better UX)
+document.querySelectorAll('.nav-links a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.getElementById('navLinks').classList.remove('open');
+    document.getElementById('navBtn').classList.remove('open');
+  });
+});
 
 // ── Contact Form Submit ─────────────────────────────
 document.addEventListener("DOMContentLoaded", () => {

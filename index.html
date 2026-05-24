@@ -14,7 +14,7 @@
   <header>
     <nav>
       <div class="nav-logo">Akasha<span>.</span></div>
-      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">&#9776;</button>
       <div class="nav-links" id="navLinks">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -57,7 +57,7 @@
       </div>
       <div class="hero-image">
         <div class="hero-img-ring">
-          <img src="images/m3.c6f768de95b90e5cd496.jpg" alt="Akasha Iqbal" />
+          <img src="images/m3.c6f768de95b90e5cd496.jpg" alt="Akasha Iqbal" loading="lazy" />
         </div>
       </div>
     </section>
@@ -65,7 +65,7 @@
     <!-- ───── ABOUT ───── -->
     <section class="about fade-up" id="about">
       <div class="about-image">
-        <img src="images/image.png" alt="Akasha Iqbal" />
+        <img src="images/image.png" alt="Akasha Iqbal" loading="lazy" />
       </div>
       <div class="about-content">
         <p class="section-label">Who I Am</p>
@@ -151,114 +151,159 @@
       </div>
     </section>
 
-    <!-- ───── PROJECTS ───── -->
-    <section class="projects fade-up" id="projects">
+  <!-- ───── PROJECTS ───── -->
+<section class="projects fade-up" id="projects">
 
-      <div class="projects-heading-wrap">
-        <p class="section-label center">What I've Built</p>
-        <h1 class="projects-main-title">My <span class="accent">Projects</span></h1>
+  <div class="projects-heading-wrap">
+    <p class="section-label center">What I've Built</p>
+    <h1 class="projects-main-title">My <span class="accent">Projects</span></h1>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="proj-card">
+      <div class="proj-thumb" style="background: linear-gradient(135deg,#1a0533,#6E2B8A);">
+        <span class="proj-year">2026</span>
+        <div class="proj-thumb-emoji">📔</div>
+        <div class="proj-thumb-name">Mindful Journal</div>
       </div>
-
-      <div class="projects-grid">
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#1a0533,#6E2B8A);">
-            <span class="proj-year">2026</span>
-            <div class="proj-thumb-emoji">📔</div>
-            <div class="proj-thumb-name">Mindful Journal</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">React · Node.js</span>
-            <h3>Mindful Journal</h3>
-            <p>A wellness web app for daily journaling, mood tracking, and mindfulness exercises.</p>
-            <div class="proj-btns">
-              <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
-            </div>
-          </div>
+      <div class="proj-body">
+        <span class="proj-tag">React · Node.js</span>
+        <h3>Mindful Journal</h3>
+        <p>A wellness web app for daily journaling, mood tracking, and mindfulness exercises.</p>
+        <div class="proj-btns">
+          <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
         </div>
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#001533,#0a3a6e);">
-            <span class="proj-year">2025</span>
-            <div class="proj-thumb-emoji">🏨</div>
-            <div class="proj-thumb-name">Grand Horizon</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">React · Node.js</span>
-            <h3>Grand Horizon</h3>
-            <p>A hotel reservation website with room browsing, booking form, and availability check.</p>
-            <div class="proj-btns">
-              <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#330015,#6e0a2f);">
-            <span class="proj-year">2024</span>
-            <div class="proj-thumb-emoji">🎂</div>
-            <div class="proj-thumb-name">Leceria Cakes</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">HTML · CSS · JS</span>
-            <h3>Leceria Cakes</h3>
-            <p>A sweet bakery website showcasing cakes, custom orders, and an online menu.</p>
-            <div class="proj-btns">
-              <a href="https://leceria-cakes.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#0d0d33,#1a1a6e);">
-            <span class="proj-year">2026</span>
-            <div class="proj-thumb-emoji">💼</div>
-            <div class="proj-thumb-name">Portfolio</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">HTML · CSS · JS</span>
-            <h3>Portfolio</h3>
-            <p>A personal portfolio to showcase skills, projects, and contact information.</p>
-            <div class="proj-btns">
-              <a href="https://portfolio-cqyi.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#003322,#006644);">
-            <span class="proj-year">2026</span>
-            <div class="proj-thumb-emoji">🎵</div>
-            <div class="proj-thumb-name">Music Website</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">React</span>
-            <h3>Music Website</h3>
-            <p>A music streaming UI with player controls and artist pages.</p>
-            <div class="proj-btns">
-              <button class="btn-demo-ghost">Coming Soon</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-thumb" style="background: linear-gradient(135deg,#1a1500,#4a3c00);">
-            <span class="proj-year">2025</span>
-            <div class="proj-thumb-emoji">🎓</div>
-            <div class="proj-thumb-name">Uni Template</div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag">HTML · CSS</span>
-            <h3>University Template</h3>
-            <p>A clean university website template with departments and admission info.</p>
-            <div class="proj-btns">
-              <button class="btn-demo-ghost">Coming Soon</button>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </section>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-thumb" style="background: linear-gradient(135deg,#001533,#0a3a6e);">
+        <span class="proj-year">2025</span>
+        <div class="proj-thumb-emoji">🏨</div>
+        <div class="proj-thumb-name">Grand Horizon</div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-tag">React · Node.js</span>
+        <h3>Grand Horizon</h3>
+        <p>A hotel reservation website with room browsing, booking form, and availability check.</p>
+        <div class="proj-btns">
+          <a href="https://mindfuljournal.it.com" target="_blank"><button class="btn-demo">Live Demo</button></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-thumb" style="background: linear-gradient(135deg,#330015,#6e0a2f);">
+        <span class="proj-year">2024</span>
+        <div class="proj-thumb-emoji">🎂</div>
+        <div class="proj-thumb-name">Leceria Cakes</div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-tag">HTML · CSS · JS</span>
+        <h3>Leceria Cakes</h3>
+        <p>A sweet bakery website showcasing cakes, custom orders, and an online menu.</p>
+        <div class="proj-btns">
+          <a href="https://leceria-cakes.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-thumb" style="background: linear-gradient(135deg,#0d0d33,#1a1a6e);">
+        <span class="proj-year">2026</span>
+        <div class="proj-thumb-emoji">💼</div>
+        <div class="proj-thumb-name">Portfolio</div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-tag">HTML · CSS · JS</span>
+        <h3>Portfolio</h3>
+        <p>A personal portfolio to showcase skills, projects, and contact information.</p>
+        <div class="proj-btns">
+          <a href="https://portfolio-cqyi.vercel.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-thumb" style="background: linear-gradient(135deg,#003322,#006644);">
+        <span class="proj-year">2026</span>
+        <div class="proj-thumb-emoji">🎵</div>
+        <div class="proj-thumb-name">Music Website</div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-tag">React</span>
+        <h3>Music Website</h3>
+        <p>A music streaming UI with player controls and artist pages.</p>
+        <div class="proj-btns">
+          <button class="btn-demo-ghost">Coming Soon</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── CarHub card ── -->
+    <div class="proj-card">
+      <div class="proj-thumb proj-thumb--car" style="background: linear-gradient(135deg,#0d0d0d,#1c1c1c);">
+        <span class="proj-year">2025</span>
+
+        <!-- inline SVG car illustration -->
+        <svg class="car-thumb-svg" viewBox="0 0 260 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="130" cy="100" rx="110" ry="7" fill="rgba(0,0,0,0.5)"/>
+          <path d="M22 80 L22 67 Q24 61 40 54 L72 43 Q81 27 99 23 L152 23 Q170 23 184 34 L212 50 Q228 56 230 67 L230 80 Z" fill="url(#cg1)" stroke="#2e2e2e" stroke-width="1"/>
+          <defs>
+            <linearGradient id="cg1" x1="126" y1="23" x2="126" y2="80" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#252525"/>
+              <stop offset="100%" stop-color="#111111"/>
+            </linearGradient>
+            <linearGradient id="wg1" x1="90" y1="26" x2="148" y2="43" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1a3a5c" stop-opacity="0.95"/>
+              <stop offset="100%" stop-color="#0d2040" stop-opacity="0.75"/>
+            </linearGradient>
+            <linearGradient id="wg2" x1="152" y1="26" x2="192" y2="43" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1a3a5c" stop-opacity="0.95"/>
+              <stop offset="100%" stop-color="#0d2040" stop-opacity="0.75"/>
+            </linearGradient>
+          </defs>
+          <rect x="90" y="26" width="58" height="16" rx="3" fill="url(#wg1)" stroke="#222" stroke-width="0.5"/>
+          <rect x="152" y="26" width="38" height="16" rx="3" fill="url(#wg2)" stroke="#222" stroke-width="0.5"/>
+          <path d="M22 80 L230 80 L234 86 L18 86 Z" fill="#161616"/>
+          <path d="M18 86 L234 86 L230 94 L22 94 Z" fill="#111" stroke="#1e1e1e" stroke-width="0.5"/>
+          <!-- left wheel -->
+          <circle cx="60" cy="93" r="15" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+          <circle cx="60" cy="93" r="10" fill="#181818" stroke="#e63e00" stroke-width="1.5"/>
+          <circle cx="60" cy="93" r="4" fill="#0d0d0d"/>
+          <line x1="60" y1="83" x2="60" y2="87" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="60" y1="99" x2="60" y2="103" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="50" y1="93" x2="54" y2="93" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="66" y1="93" x2="70" y2="93" stroke="#e63e00" stroke-width="1.5"/>
+          <!-- right wheel -->
+          <circle cx="192" cy="93" r="15" fill="#111" stroke="#2a2a2a" stroke-width="1"/>
+          <circle cx="192" cy="93" r="10" fill="#181818" stroke="#e63e00" stroke-width="1.5"/>
+          <circle cx="192" cy="93" r="4" fill="#0d0d0d"/>
+          <line x1="192" y1="83" x2="192" y2="87" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="192" y1="99" x2="192" y2="103" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="182" y1="93" x2="186" y2="93" stroke="#e63e00" stroke-width="1.5"/>
+          <line x1="198" y1="93" x2="202" y2="93" stroke="#e63e00" stroke-width="1.5"/>
+          <!-- headlight -->
+          <rect x="26" y="63" width="13" height="5" rx="2" fill="#e63e00" opacity="0.9"/>
+          <!-- taillight -->
+          <rect x="214" y="63" width="13" height="5" rx="2" fill="#e63e00" opacity="0.7"/>
+        </svg>
+
+        <div class="proj-thumb-name">CarHub</div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-tag">HTML · CSS · JS</span>
+        <h3>CarHub</h3>
+        <p>A sleek car listing website with model specs, gallery views, and filtering by brand and price range.</p>
+        <div class="proj-btns">
+          <a href="https://filnaproject110.netlify.app/" target="_blank"><button class="btn-demo">Live Demo</button></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
 
     <!-- ───── EXPERIENCE & EDUCATION ───── -->
     <section class="timeline-section fade-up" id="experience">

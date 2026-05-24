@@ -130,6 +130,9 @@ nav {
 .nav-links a:hover { color: var(--cyan); }
 .nav-links a:hover::after { width: 100%; }
 
+.nav-links a.active { color: var(--cyan); }
+.nav-links a.active::after { width: 100%; }
+
 .btn {
   display: flex;
   gap: 12px;
@@ -283,6 +286,27 @@ nav {
   object-position: center;
 }
 
+/* slow rotation ring + counter-rotate image for subtle motion */
+.hero-img-ring {
+  will-change: transform;
+  animation: ringSpin 14s linear infinite, ringPulse 3s ease-in-out infinite;
+}
+
+@keyframes ringSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.hero-img-ring img {
+  animation: ringCounter 14s linear infinite;
+  will-change: transform;
+}
+
+@keyframes ringCounter {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+
 /* ═══════════════════════════════════════
    ABOUT
 ═══════════════════════════════════════ */
@@ -296,9 +320,14 @@ nav {
   border-bottom: 1px solid rgba(0,180,216,0.1);
 }
 
-.about-image { flex-shrink: 0; }
+.about-image {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 420px;
+}
 .about-image img {
-  width: 380px; height: 420px;
+  width: 100%;
+  height: auto;
   object-fit: cover;
   border-radius: var(--radius);
   border: 2px solid var(--card-border);
@@ -532,6 +561,8 @@ nav {
   position: relative;
   overflow: hidden;
 }
+.proj-thumb { transition: transform 0.45s cubic-bezier(.2,.9,.2,1), box-shadow 0.3s ease; }
+.proj-card:hover .proj-thumb { transform: translateY(-6px) scale(1.02); }
 .proj-thumb::after {
   content: '';
   position: absolute;
@@ -636,6 +667,30 @@ nav {
   border-radius: 8px;
   cursor: default;
   font-family: var(--font-body);
+}
+/* CarHub thumbnail tweaks */
+.proj-thumb--car {
+  position: relative;
+  overflow: hidden;
+}
+.proj-thumb--car::before {
+  content: '';
+  position: absolute;
+  bottom: 28px;
+  left: 10%;
+  right: 10%;
+  height: 8px;
+  background: radial-gradient(ellipse at center, rgba(230,62,0,0.35) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(4px);
+  z-index: 0;
+}
+.car-thumb-svg {
+  width: 200px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2px;
 }
 
 /* ═══════════════════════════════════════
